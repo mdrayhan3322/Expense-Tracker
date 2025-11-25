@@ -1,5 +1,6 @@
 from django.db import models
 from django.utils import timezone
+
 class Expense(models.Model):
     CATEGORY_CHOICES = [
         ('food', 'Food'),
@@ -23,4 +24,3 @@ class Expense(models.Model):
     
     def __str__(self):
         return f"{self.title} - ${self.amount}"
-
